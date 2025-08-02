@@ -1,0 +1,17 @@
+# Ignore virtual environment
+cropcare-env/
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore model files (too big for GitHub)
+*.h5
+*.pkl
+
+# Ignore system files
+.DS_Store
+Thumbs.db
